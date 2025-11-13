@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+          <form id="commentForm">
+            <div class="ava">
+              <label for="name">Имя:</label>
+              <input type="text" id="name" required><br><br>
+              <label for="avatar">Ссылка на аватар:</label>
+            </div>
+            <input type="url" id="avatar" required><br><br>
+            <label for="comment">Комментарий:</label>
+            <textarea id="comment" required></textarea><br><br>
+            <button type="submit">Отправить</button>
+            <button type="reset">Сбросить</button>
+          </form>
+        </div>
+        <div class="output-container">
+          <div id="output"></div>
+        </div>
+      </div>
+      <script src="code.js"></script>
+</body>
+</html>
